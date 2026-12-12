@@ -1,0 +1,208 @@
+/* Fonts */
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto/static/Roboto-Regular.ttf');
+}
+@font-face {
+    font-family: 'Roboto-Light';
+    src: url('../fonts/Roboto/static/Roboto-Light.ttf');
+}
+/* End Fonts */
+/* Global Style */
+* {
+    font-family: 'Roboto';
+    box-sizing: border-box;
+}
+body {
+    background-color: #ddd;
+}
+.clear-fix {
+    clear: both;
+}
+.p-40 {
+    padding: 40px;
+}
+.mt-40 {
+    margin-top: 40px;
+}
+.mb-40 {
+    margin-bottom: 40px;
+}
+.float-left {
+    float: left;
+}
+/* End Global Style */
+
+/* Container */
+.container {
+    width: 80%;
+    margin: auto;
+}
+/* End Container */
+
+/* headerSection */
+.headerSection {
+    text-align: center;
+    background-color: rgb(27, 35, 119);
+    color: white;
+    border-radius: 20px;
+}
+.headerSection h1 {
+    margin-top: 0;
+}
+.headerSection p {
+    font-family: 'Roboto-Light';
+    color: #ccc;
+}
+.headerSection .links {
+    margin-top: 30px;
+}
+.headerSection .links a {
+    text-decoration: none;
+    color: white;
+    font-family: 'Roboto-Light';
+    padding: 10px 20px;
+    background: rgb(44 51 125);
+    border-radius: 20px;
+    border: 0.4px solid;
+    margin: 0 10px;
+}
+/* End headerSection */
+
+/* AboutmeSection */
+.AboutmeSection {
+    background-color: white;
+    border-radius: 20px;
+}
+.AboutmeSection h2 {
+    margin-top: 0px;
+    border-bottom: 1px solid;
+    border-color: rgb(44 51 125 / 0.2);
+    padding-bottom: 16px;
+}
+.AboutmeSection .detail .image {
+    width: 20%;
+    float: left;
+}
+.AboutmeSection .detail .image img {
+    width: 80%;
+    border-radius: 50%;
+    text-align: center;
+}
+.AboutmeSection .detail .description {
+    width: 80%;
+    float: left;
+    font-size: 14px;
+}
+.AboutmeSection .detail .description p {
+    margin: 30px 0;
+}
+.AboutmeSection .detail .description span {
+    font-size: 16px;
+    color: rgb(44 51 125);
+    font-weight: bold;
+}
+.AboutmeSection .detail .description a {
+    text-decoration: none;
+    padding: 20px;
+    color: #fefefe;
+    background-color: rgb(44 51 125);
+    border-radius: 20px;
+    font-weight: bold;
+}
+/* EndAboutmeSection */
+
+/* mySkillsSection */
+.mySkillsSection {
+    background-color: #fefefe;
+    border-radius: 20px;
+}
+.mySkillsSection h2 {
+    margin-top: 0px;
+    border-bottom: 1px solid;
+    border-color: rgb(44 51 125 / 0.2);
+    padding-bottom: 16px;
+}
+.mySkillsSection .cards .card {
+    background-color: #fff;
+    padding: 10px;
+    border: .5px solid #ccc;
+    border-radius: 10px;
+    width: 22%;
+    float: left;
+    margin: 0 10px;
+}
+.mySkillsSection .cards .card h3 {
+    color: rgb(73, 87, 242);
+}
+/* End mySkillsSection */
+
+/* experiences */
+.experiences {
+    background-color: #fefefe;
+    border-radius: 20px;
+}
+.experiences h2 {
+    margin-top: 0px;
+    border-bottom: 1px solid;
+    border-color: rgb(44 51 125 / 0.2);
+    padding-bottom: 16px;
+}
+.experiences .card {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-left: 5px solid rgb(27, 35, 119);
+    border-radius: 20px;
+    margin: 20px 0;
+}
+.experiences .card .image {
+    width: 15%;
+    border-radius: 20px;
+    float: left;
+}
+.experiences .card .image img {
+    width: 80%;
+}
+.experiences .card .special {
+    color: rgb(44, 54, 170);
+}
+/* End experiences */
+
+/* contactSection */
+.contactSection {
+    background-color: rgb(50 61 196);
+    border-radius: 20px;
+    color: #fff;
+}
+.contactSection h2 {
+    color: #fff;
+    margin-top: 0px;
+    border-bottom: 1px solid;
+    border-color: rgb(255 255 255 / 0.2);
+    padding-bottom: 16px;
+}
+.contactSection p {
+    margin-bottom: 40px;
+}
+.contactSection .links a {
+    text-decoration: none;
+    color: #fff;
+    background: rgb(80 88 184);
+    padding: 16px;
+    border-radius: 12px;
+    margin: 10px;
+    border: 0.1px solid
+}
+/* End contactSection */
+
+/* footer */
+.footer {
+    background-color: rgb(19, 23, 74);
+    border-radius: 20px;
+    color: #fff;
+    text-align: center;
+}
+.footer span {
+    color: rgb(131, 139, 255);
+}
+/* End footer */
